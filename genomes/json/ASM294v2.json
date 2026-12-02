@@ -21,8 +21,5 @@
       "visibilityWindow": -1,
       "order": 100000
     }
-  ],
-  "hubs": [
-    "https://hgdownload.soe.ucsc.edu/hubs/GCF/000/002/945/GCF_000002945.1/hub.txt"
   ]
 }

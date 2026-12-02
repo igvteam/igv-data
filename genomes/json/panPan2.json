@@ -18,8 +18,5 @@
       "indexed": false,
       "order": 100000
     }
-  ],
-  "hubs": [
-    "https://hgdownload.soe.ucsc.edu/hubs/GCF/000/258/655/GCF_000258655.2/hub.txt"
   ]
 }

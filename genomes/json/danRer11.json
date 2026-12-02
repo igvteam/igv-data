@@ -47,8 +47,5 @@
       "labelField": "geneName2",
       "order": 100000
     }
-  ],
-  "hubs": [
-    "https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/danRer11/hub.txt"
   ]
 }
