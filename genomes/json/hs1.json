@@ -50,5 +50,6 @@
       "color": "rgb(12,12,120)",
       "visibilityWindow": -1
     }
-  ]
+  ],
+  "annotationHub": "https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/hs1/hub.txt"
 }

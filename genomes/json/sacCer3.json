@@ -40,5 +40,6 @@
       "html": "https://www.ncbi.nlm.nih.gov/refseq/refseq_select/",
       "order": 100000
     }
-  ]
+  ],
+  "annotationHub": "https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/sacCer3/hub.txt"
 }

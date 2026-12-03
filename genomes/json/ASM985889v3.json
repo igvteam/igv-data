@@ -27,5 +27,6 @@
       "order": 100000
     }
   ],
-  "fromJson": true
+  "fromJson": true,
+  "annotationHub": "https://hgdownload.soe.ucsc.edu/hubs/GCF/009/858/895/GCF_009858895.2/hub.txt"
 }

@@ -15,5 +15,6 @@
       "indexed": false,
       "order": 1000000
     }
-  ]
+  ],
+  "annotationHub": "https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/canFam6/hub.txt"
 }

@@ -1,105 +1,56 @@
-# Hubs by genome ID.  A genome ID on a line of its own, followed by one hub url per line.  The first hub is the
-# genome's annotation hub.  Blocks are separated by a blank line.
-
-GCF_000002945.1
-    https://hgdownload.soe.ucsc.edu/hubs/GCF/000/002/945/GCF_000002945.1/hub.txt
-
-GCF_009858895.2
-    https://hgdownload.soe.ucsc.edu/hubs/GCF/009/858/895/GCF_009858895.2/hub.txt
+# Hubs by genome ID, other than the genome's annotation hub, which is the "annotationHub" property of its
+# definition.  A genome ID on a line of its own, followed by one hub url per line.  Blocks are separated by a
+# blank line.
 
 bosTau9
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/bosTau9/hub.txt
     https://hgdownload.soe.ucsc.edu/hubs/GCF/002/263/795/GCF_002263795.1/hub.txt
 
-canFam3
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/canFam3/hub.txt
-
 canFam4
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/canFam4/hub.txt
     https://hgdownload.soe.ucsc.edu/hubs/GCF/011/100/685/GCF_011100685.1/hub.txt
 
-canFam5
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/canFam5/hub.txt
-
 canFam6
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/canFam6/hub.txt
     https://hgdownload.soe.ucsc.edu/hubs/GCF/000/002/285/GCF_000002285.5/hub.txt
 
 ce11
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/ce11/hub.txt
     https://hgdownload.soe.ucsc.edu/hubs/GCF/000/002/985/GCF_000002985.6/hub.txt
 
-danRer10
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/danRer10/hub.txt
-
-danRer11
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/danRer11/hub.txt
-
 dm6
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/dm6/hub.txt
     https://hgdownload.soe.ucsc.edu/hubs/GCF/000/001/215/GCF_000001215.4/hub.txt
 
 galGal6
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/galGal6/hub.txt
     https://hgdownload.soe.ucsc.edu/hubs/GCF/000/002/315/GCF_000002315.6/hub.txt
 
 gorGor6
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/gorGor6/hub.txt
     https://hgdownload.soe.ucsc.edu/hubs/GCF/008/122/165/GCF_008122165.1/hub.txt
 
 hg18
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/hg18/hub.txt
     https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/hg18/tumorscape/hub.txt
     https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/hg18/gbm/hub.txt
 
 hg19
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/hg19/hub.txt
     https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/hg19/hub_1kg.txt
     https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/hg19/hub_tutorials.txt
 
-hg38
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/hg38/hub.txt
-
-hg38_1kg
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/hg38/hub.txt
-
 hs1
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/hs1/hub.txt
     https://hgdownload.soe.ucsc.edu/gbdb/hs1/hubs/public/hub.txt
 
 macFas5
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/macFas5/hub.txt
     https://hgdownload.soe.ucsc.edu/hubs/GCA/000/364/345/GCA_000364345.1/hub.txt
 
 mm10
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/mm10/hub.txt
     https://hgdownload.soe.ucsc.edu/hubs/GCF/000/001/635/GCF_000001635.26/hub.txt
 
 mm39
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/mm39/hub.txt
     https://hgdownload.soe.ucsc.edu/hubs/GCF/000/001/635/GCF_000001635.27/hub.txt
 
-panPan2
-    https://hgdownload.soe.ucsc.edu/hubs/GCF/000/258/655/GCF_000258655.2/hub.txt
-
 panTro6
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/panTro6/hub.txt
     https://hgdownload.soe.ucsc.edu/hubs/GCA/002/880/755/GCA_002880755.3/hub.txt
 
-rn6
-    https://hgdownload.soe.ucsc.edu/hubs/GCF/000/001/895/GCF_000001895.5/hub.txt
-
 rn7
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/rn7/hub.txt
     https://hgdownload.soe.ucsc.edu/hubs/GCF/015/227/675/GCF_015227675.2/hub.txt
 
 sacCer3
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/sacCer3/hub.txt
     https://hgdownload.soe.ucsc.edu/hubs/GCF/000/146/045/GCF_000146045.2/hub.txt
 
 susScr11
-    https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/susScr11/hub.txt
     https://hgdownload.soe.ucsc.edu/hubs/GCF/000/003/025/GCF_000003025.6/hub.txt
-
-tair10
-    https://hgdownload.soe.ucsc.edu/hubs/GCF/000/001/735/GCF_000001735.3/hub.txt
