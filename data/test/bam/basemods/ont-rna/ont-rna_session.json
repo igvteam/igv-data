@@ -1,0 +1,177 @@
+{
+  "reference": {
+    "id": "sampled_context_strands",
+    "name": "sampled_context_strands",
+    "fastaURL": "sampled_context_strands.fa",
+    "indexURL": "sampled_context_strands.fa.fai",
+    "wholeGenomeView": false,
+    "chromosomeOrder": [
+      "rand_ref_RNA_01",
+      "rand_ref_RNA_02",
+      "rand_ref_RNA_03",
+      "rand_ref_RNA_04",
+      "rand_ref_RNA_05",
+      "rand_ref_RNA_06"
+    ]
+  },
+  "locus": "rand_ref_RNA_01:1-100",
+  "tracks": [
+    {
+      "sequenceTranslationStrandValue": "+",
+      "name": "Reference sequence",
+      "shouldShowTranslation": false,
+      "id": "3b1e7c90",
+      "type": "sequence",
+      "order": -9007199254740991
+    },
+    {
+      "path": "sampled_context_m6A_sites.bed",
+      "format": "bed",
+      "name": "m6A sites",
+      "id": "a41c02d7",
+      "type": "annotation",
+      "displayMode": "COLLAPSED",
+      "order": 1
+    },
+    {
+      "flipAxis": false,
+      "drawBaseline": true,
+      "format": "bam",
+      "mid": 0,
+      "type": "coverage",
+      "autoscale": true,
+      "path": "m6A_rep1.bam",
+      "logScale": false,
+      "min": 0,
+      "name": "m6A_rep1.bam Coverage",
+      "id": "5e9d3f18",
+      "alleleFreqThreshold": 0.2,
+      "order": 2
+    },
+    {
+      "path": "m6A_rep1.bam",
+      "visible": false,
+      "format": "bam",
+      "name": "m6A_rep1.bam Junctions",
+      "id": "c7260b4e",
+      "type": "junction",
+      "autoscale": true,
+      "maxdepth": 50,
+      "order": 3,
+      "height": 60,
+      "rowHeight": 35
+    },
+    {
+      "color": "185,185,185",
+      "format": "bam",
+      "type": "alignment",
+      "displayMode": "SQUISHED",
+      "experimentType": "THIRD_GEN",
+      "path": "m6A_rep1.bam",
+      "duplicatesOption": "FILTER",
+      "name": "m6A_rep1.bam",
+      "colorOption": "BASE_MODIFICATION",
+      "id": "90f8a6d2",
+      "order": 4,
+      "height": 300,
+      "rowHeight": 14
+    },
+    {
+      "path": "sampled_context_m5C_sites.bed",
+      "format": "bed",
+      "name": "m5C sites",
+      "id": "1d57e8b3",
+      "type": "annotation",
+      "displayMode": "COLLAPSED",
+      "order": 5
+    },
+    {
+      "flipAxis": false,
+      "drawBaseline": true,
+      "format": "bam",
+      "mid": 0,
+      "type": "coverage",
+      "autoscale": true,
+      "path": "m5C_rep1.bam",
+      "logScale": false,
+      "min": 0,
+      "name": "m5C_rep1.bam Coverage",
+      "id": "f20b94a6",
+      "alleleFreqThreshold": 0.2,
+      "order": 6
+    },
+    {
+      "path": "m5C_rep1.bam",
+      "visible": false,
+      "format": "bam",
+      "name": "m5C_rep1.bam Junctions",
+      "id": "68c3d51f",
+      "type": "junction",
+      "autoscale": true,
+      "maxdepth": 50,
+      "order": 7,
+      "height": 60,
+      "rowHeight": 35
+    },
+    {
+      "color": "185,185,185",
+      "format": "bam",
+      "type": "alignment",
+      "displayMode": "SQUISHED",
+      "experimentType": "THIRD_GEN",
+      "path": "m5C_rep1.bam",
+      "duplicatesOption": "FILTER",
+      "name": "m5C_rep1.bam",
+      "colorOption": "BASE_MODIFICATION",
+      "id": "b3e47a09",
+      "order": 8,
+      "height": 300,
+      "rowHeight": 14
+    },
+    {
+      "path": "sampled_context_inosine_sites.bed",
+      "format": "bed",
+      "name": "inosine sites",
+      "id": "7ac1d4e2",
+      "type": "annotation",
+      "displayMode": "COLLAPSED",
+      "order": 9
+    },
+    {
+      "path": "sampled_context_pseU_sites.bed",
+      "format": "bed",
+      "name": "pseU sites",
+      "id": "2f96b0c5",
+      "type": "annotation",
+      "displayMode": "COLLAPSED",
+      "order": 10
+    },
+    {
+      "path": "sampled_context_A_sites.bed",
+      "format": "bed",
+      "name": "A sites (canonical)",
+      "id": "e85a317d",
+      "type": "annotation",
+      "displayMode": "COLLAPSED",
+      "order": 11
+    },
+    {
+      "path": "sampled_context_C_sites.bed",
+      "format": "bed",
+      "name": "C sites (canonical)",
+      "id": "4c0de9f6",
+      "type": "annotation",
+      "displayMode": "COLLAPSED",
+      "order": 12
+    },
+    {
+      "path": "sampled_context_U_sites.bed",
+      "format": "bed",
+      "name": "U sites (canonical)",
+      "id": "d1b72a38",
+      "type": "annotation",
+      "displayMode": "COLLAPSED",
+      "order": 13
+    }
+  ]
+}
