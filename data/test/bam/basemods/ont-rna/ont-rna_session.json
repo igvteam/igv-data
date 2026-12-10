@@ -1,4 +1,5 @@
 {
+  "urlsRelativeToSession": true,
   "reference": {
     "id": "sampled_context_strands",
     "name": "sampled_context_strands",

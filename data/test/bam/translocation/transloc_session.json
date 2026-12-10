@@ -1,0 +1,141 @@
+{
+  "urlsRelativeToSession": true,
+  "reference": {
+    "rsdbURL": "https://igv.org/genomes/data/hg38/refSeqHistorical.bb",
+    "chromSizesURL": "https://igv.org/genomes/data/hg38/hg38.chrom.sizes",
+    "maneBbURL": "https://igv.org/genomes/data/hg38/mane.1.0.bb",
+    "indexURL": "https://igv.org/genomes/data/hg38/hg38.fa.fai",
+    "fastaURL": "https://igv.org/genomes/data/hg38/hg38.fa",
+    "wholeGenomeView": true,
+    "chromosomeOrder": [
+      "chr1",
+      "chr2",
+      "chr3",
+      "chr4",
+      "chr5",
+      "chr6",
+      "chr7",
+      "chr8",
+      "chr9",
+      "chr10",
+      "chr11",
+      "chr12",
+      "chr13",
+      "chr14",
+      "chr15",
+      "chr16",
+      "chr17",
+      "chr18",
+      "chr19",
+      "chr20",
+      "chr21",
+      "chr22",
+      "chrX",
+      "chrY"
+    ],
+    "tracks": [{
+      "visibilityWindow": 1615203887,
+      "format": "bigbed",
+      "description": "MANE v1.0 transcripts with RefSeq labels",
+      "nameField": "nucAcc",
+      "type": "annotation",
+      "url": "https://ftp.ncbi.nlm.nih.gov/refseq/MANE/trackhub/data/release_1.0/MANE.GRCh38.v1.0.refseq.bb",
+      "labelField": "nucAcc",
+      "longLabel": "MANE v1.0 transcripts with RefSeq labels",
+      "name": "MANE v1.0 - Refseq",
+      "html": "https://www.ncbi.nlm.nih.gov/refseq/MANE/",
+      "id": "ce1a6200",
+      "group": "genes",
+      "order": 1,
+      "rowHeight": 35
+    }],
+    "hubs": ["https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/hg38/hub.txt"],
+    "twoBitURL": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/hg38.2bit",
+    "maneTrixURL": "https://igv.org/genomes/data/hg38/mane.1.0.ix",
+    "aliasURL": "https://igv.org/genomes/data/hg38/hg38_alias.tab",
+    "name": "Human (GRCh38/hg38)",
+    "cytobandURL": "https://igv.org/genomes/data/hg38/cytoBandIdeo.txt.gz",
+    "id": "hg38"
+  },
+  "geneList": {
+    "frames": [
+      {
+        "name": "chr19:29,895,188-29,905,188",
+        "start": 2.9895187E7,
+        "end": 2.9905188E7,
+        "chr": "chr19"
+      },
+      {
+        "name": "chr16:79,827,000-79,837,000",
+        "start": 7.9825808E7,
+        "end": 7.9835809E7,
+        "chr": "chr16"
+      }
+    ],
+    "loci": [
+      "chr19:29,895,188-29,905,188",
+      "chr16:79,827,000-79,837,000"
+    ]
+  },
+  "hiddenAttributes": [
+    "DATA FILE",
+    "DATA TYPE",
+    "NAME"
+  ],
+  "nextAutoscaleGroup": 6,
+  "tracks": [
+    {
+      "sequenceTranslationStrandValue": "+",
+      "name": "Reference sequence",
+      "shouldShowTranslation": false,
+      "id": "7b1265d0",
+      "type": "sequence",
+      "order": -9007199254740991
+    },
+    {
+      "flipAxis": false,
+      "drawBaseline": true,
+      "max": 17,
+      "format": "bam",
+      "mid": 0,
+      "type": "coverage",
+      "autoscale": true,
+      "path": "hg38.translocation.bam",
+      "logScale": false,
+      "min": 0,
+      "name": "hg38.translocation.bam Coverage",
+      "id": "14546a55",
+      "alleleFreqThreshold": 0.2,
+      "order": 2
+    },
+    {
+      "path": "hg38.translocation.bam",
+      "visible": false,
+      "format": "bam",
+      "name": "hg38.translocation.bam Junctions",
+      "id": "e2b0dcab",
+      "type": "junction",
+      "autoscale": true,
+      "maxdepth": 50,
+      "order": 3,
+      "height": 60,
+      "rowHeight": 35
+    },
+    {
+      "color": "185,185,185",
+      "format": "bam",
+      "type": "alignment",
+      "displayMode": "EXPANDED",
+      "experimentType": "THIRD_GEN",
+      "path": "hg38.translocation.bam",
+      "duplicatesOption": "FILTER",
+      "hideSmallIndels": true,
+      "indexlSizeThreshold": 50,
+      "name": "hg38.translocation.bam",
+      "id": "7a638616",
+      "order": 4,
+      "height": 300,
+      "rowHeight": 14
+    }
+  ]
+}
