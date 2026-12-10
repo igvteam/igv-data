@@ -12,15 +12,19 @@ definition they reference is reachable, and then that the hubs those definitions
 reference are reachable as well.  web/genomes.json holds its definitions inline
 rather than by reference, so for that list only the hubs are followed.
 
-A URL under <host>/genomes must resolve to a file in the mirror; json files are
-parsed to catch a truncated copy.  URLs under <host>/genomes/data are the
-exception, as that tree is hosted separately, and are checked over http along
-with everything pointing off the mirror.
+Then checks every URL into <host>/data found in the text files of the mirror,
+the tutorial tracks and alias files the hubs and definitions refer to.
+
+A URL under <host>/genomes or <host>/data must resolve to a file in the mirror;
+json files are parsed to catch a truncated copy.  URLs under <host>/genomes/data
+are the exception, as that tree is hosted separately, and are checked over http
+along with everything pointing off the mirror.
 
 Exits non-zero if any reference does not resolve.
 """
 import json
 import os
+import re
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -34,10 +38,12 @@ MIRROR = sys.argv[1]
 HOST = (sys.argv[2] if len(sys.argv) > 2 else DEFAULT_HOST).rstrip("/")
 GENOMES = os.path.join(MIRROR, "genomes")
 PREFIX = HOST + "/genomes/"
-DATA_PREFIX = HOST + "/genomes/data/"
+DATA_PREFIX = HOST + "/genomes/data/"       # hosted separately, not in the mirror
+DATA_TREE_PREFIX = HOST + "/data/"          # the repository's own data tree
 
-if not os.path.isdir(GENOMES):
-    sys.exit("ERROR: no genomes directory in %s" % MIRROR)
+for tree in ("genomes", "data"):
+    if not os.path.isdir(os.path.join(MIRROR, tree)):
+        sys.exit("ERROR: no %s directory in %s" % (tree, MIRROR))
 
 http_cache = {}
 
@@ -63,7 +69,24 @@ def local_path(url):
     """The file a mirror URL must resolve to, or None if it is not one."""
     if url.startswith(PREFIX) and not url.startswith(DATA_PREFIX):
         return os.path.join(GENOMES, url[len(PREFIX):])
+    if url.startswith(DATA_TREE_PREFIX):
+        return os.path.join(MIRROR, "data", url[len(DATA_TREE_PREFIX):])
     return None
+
+
+def data_references():
+    """Every URL into <host>/data in the text files of the mirror."""
+    pattern = re.compile(re.escape(DATA_TREE_PREFIX) + r"[^\s\"'<>,)]+")
+    urls = []
+    for tree in ("genomes", "data"):
+        for root, _, files in os.walk(os.path.join(MIRROR, tree)):
+            for name in files:
+                try:
+                    with open(os.path.join(root, name), encoding="utf-8") as f:
+                        urls += pattern.findall(f.read())
+                except (UnicodeDecodeError, OSError):
+                    pass                # binary, and so not rewritten either
+    return unique(urls)
 
 
 def check(url):
@@ -159,6 +182,8 @@ except Exception as e:
 
 hubs = unique(hub for config in configs for hub in config.get("hubs", []))
 failures += report("hubs referenced by those definitions", run(hubs))
+
+failures += report("references into the data tree", run(data_references()))
 
 print()
 print("FAILURES: %d" % failures if failures else "All referenced files reachable")

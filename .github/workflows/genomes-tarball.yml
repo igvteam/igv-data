@@ -1,16 +1,21 @@
-# Packages the genomes tree as a release asset, so a mirror can be built with curl
-# alone -- see scripts/buildMirror.sh.
+# Packages the trees a mirror needs as release assets, so a mirror can be built with
+# curl alone -- see scripts/buildMirror.sh.
 #
-# The release tag is reused, so the download URL never changes:
+# The release tag is reused, so the download URLs never change:
+#
+#   https://github.com/igvteam/igv-data/releases/download/genomes-latest/igv-data.tar.gz
+#       genomes and data, without data/test.  Read by scripts/buildMirror.sh.
 #
 #   https://github.com/igvteam/igv-data/releases/download/genomes-latest/genomes.tar.gz
+#       genomes alone.  Read by scripts/updateLegacyXml.sh, and by copies of
+#       buildMirror.sh older than the one that mirrors data.
 
 name: genomes tarball
 
 on:
   push:
     branches: [main]
-    paths: ['genomes/**']
+    paths: ['genomes/**', 'data/**', '!data/test/**']
   workflow_dispatch:
 
 permissions:
@@ -22,16 +27,20 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Build tarball
-        run: tar czf genomes.tar.gz genomes
+      # data/test is test data for IGV development: most of the size of the
+      # repository, and not referenced by anything in the mirrored trees.
+      - name: Build tarballs
+        run: |
+          tar czf genomes.tar.gz genomes
+          tar czf igv-data.tar.gz --exclude=data/test genomes data
 
       # The tag is moved to the current commit rather than versioned, so the
-      # asset URL stays constant.  Deleting the release first replaces the asset.
+      # asset URLs stay constant.  Deleting the release first replaces the assets.
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           gh release delete genomes-latest --yes --cleanup-tag || true
-          gh release create genomes-latest genomes.tar.gz \
-              --title "genomes tree" \
+          gh release create genomes-latest genomes.tar.gz igv-data.tar.gz \
+              --title "genomes and data trees" \
               --notes "Built from ${GITHUB_SHA}"

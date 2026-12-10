@@ -5,8 +5,9 @@ Data, hubs, and genome definitions supporting [IGV](https://github.com/igvteam/i
 The genome definitions and hubs in this repository reference each other by their
 raw.githubusercontent.com URLs, so a checkout works as is.  A copy served from another
 host needs those URLs repointed at that host, which is what 'scripts/buildMirror.sh' does.
-This is how https://igv.org/genomes is maintained -- it exists for sites that are
-unwilling to whitelist raw.githubusercontent.com.
+https://igv.org/genomes and https://igv.org/data are such a copy, for sites that are
+unwilling to whitelist raw.githubusercontent.com.  igv.org has a deployment script of its
+own, as some of the genome lists there are served through usage counters.
 
 ## Hosting the genome data
 
@@ -19,21 +20,24 @@ your actual server url.
 
    ```buildMirror.sh /tmp/mirror https://myGenomeServer/igv-data```
 
-3. Check it, which follows the genome lists and the hubs they reference
+3. Check it, which follows the genome lists, the hubs they reference, and the references
+   into the 'data' directory
 
    ```verifyMirror.py /tmp/mirror https://myGenomeServer/igv-data```
 
-4. Copy the 'genomes' directory written to /tmp/mirror to the 'igv-data' directory on
-   your server.
+4. Copy the 'genomes' and 'data' directories written to /tmp/mirror to the 'igv-data'
+   directory on your server.
 
-The script needs nothing but curl and tar: it downloads the current 'genomes' tree as a
-tarball published by the 'genomes tarball' workflow, at
+The script needs nothing but curl and tar: it downloads the current 'genomes' and 'data'
+trees as a tarball published by the 'genomes tarball' workflow, at
 
 ```
-https://github.com/igvteam/igv-data/releases/download/genomes-latest/genomes.tar.gz
+https://github.com/igvteam/igv-data/releases/download/genomes-latest/igv-data.tar.gz
 ```
 
-and repoints the URLs in it at the host given on the command line.  Run it from a checkout
+and repoints the URLs in it at the host given on the command line.  The mirror is about
+170 MB.  'data/test', test data for IGV development and most of the size of the repository,
+is not part of it: nothing in the mirrored trees refers to it.  Run it from a checkout
 with '--local' to mirror work that is not pushed yet, or with '--ref <ref>' for a particular
 branch or tag; both use git rather than the download.
 
@@ -57,16 +61,9 @@ and 'genomes.tab' under 'legacy') are included.  They rarely change, so '--no-li
 them out of the mirror; they are not unpacked at all, so on an update the deployed copies are
 untouched.  'web/genomes.json' and 'legacy/genomes.json' are always copied.
 
-Only URLs that point into the mirrored tree are rewritten.  Two kinds of reference are left
-alone:
-
-* Sequence and annotation files under https://igv.org/genomes/data, which are not part of this
-  repository.
-* A handful of references into the repository's own top level 'data' directory -- tutorial
-  tracks and an alias file -- which the tarball does not include.  These stay on
-  raw.githubusercontent.com; igv.org serves the same tree at https://igv.org/data.  A site
-  that cannot reach raw.githubusercontent.com at all needs that directory copied from a
-  checkout and those URLs rewritten as well.
+Only URLs that point into the mirrored trees are rewritten.  References to files outside
+this repository are left alone, among them the sequence and annotation files under
+https://igv.org/genomes/data.
 
 You should now have a server hosting the genome data.  What clients do with it is described below.
 
