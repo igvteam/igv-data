@@ -1,40 +1,40 @@
 # genomes
-https://s3.us-east-1.amazonaws.com/igv.org.genomes/genomes.json	https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/legacy/genomes.json
-https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/genomes.json	https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/legacy/genomes.json
-https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/genomes.tsv	https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/legacy/genomes.tsv
-https://s3.us-east-1.amazonaws.com/igv.org.genomes/genomes.txt	https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/legacy/genomes.txt
-https://s3.us-east-1.amazonaws.com/igv.org.genomes/genomes.tsv	https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/legacy/genomes.tsv
-https://s3.us-east-1.amazonaws.com/igv.broadinstitute.org/genomes/genomes.txt	https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/legacy/genomes.txt
-https://igv.org/genomes/data/hg38/hg38_alias.tab	https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/data/hg38/hg38_alias.tab
-https://igv.org/genomes/data/hg19/hg19_alias.tab	https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/data/hg19/hg19_alias.tab
+https://s3.us-east-1.amazonaws.com/igv.org.genomes/genomes.json	https://igv.org/genomes/legacy/genomes.json
+https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/genomes.json	https://igv.org/genomes/legacy/genomes.json
+https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/genomes.tsv	https://igv.org/genomes/legacy/genomes.tsv
+https://s3.us-east-1.amazonaws.com/igv.org.genomes/genomes.txt	https://igv.org/genomes/legacy/genomes.txt
+https://s3.us-east-1.amazonaws.com/igv.org.genomes/genomes.tsv	https://igv.org/genomes/legacy/genomes.tsv
+https://s3.us-east-1.amazonaws.com/igv.broadinstitute.org/genomes/genomes.txt	https://igv.org/genomes/legacy/genomes.txt
+https://igv.org/genomes/data/hg38/hg38_alias.tab	https://igv.org/data/hg38/hg38_alias.tab
+https://igv.org/genomes/data/hg19/hg19_alias.tab	https://igv.org/data/hg19/hg19_alias.tab
 
-https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/ce11.json	 https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/json/ce11.json
-https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/danRer10.json	 https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/json/danRer10.json
-https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/danRer11.json	 https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/json/danRer11.json
-https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/dm3.json	 https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/json/dm3.json
-https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/dm6.json	 https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/json/dm6.json
-https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/hg18.json	 https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/json/hg18.json
-https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/hg19.json	 https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/json/hg19.json
-https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/hg38.json	 https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/json/hg38.json
-https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/hg38/hg38.json	 https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/json/hg38.json
-https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/hg38_1kg.json	 https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/json/hg38_1kg.json
-https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/hs1.json	 https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/json/hs1.json
-https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/mm10.json	 https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/json/mm10.json
-https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/mm9.json	 https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/json/mm9.json
-https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/mm39.json	 https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/json/mm39.json
-https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/sacCer3.json	 https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/json/sacCer3.json
-https://s3.us-east-1.amazonaws.com/igv.broadinstitute.org/genomes/NC_012920.1.gbk	https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/gbk/NC_012920.1.gbk
-https://s3.amazonaws.com/igv.broadinstitute.org/genomes/NC_012920.1.gbk	https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/gbk/NC_012920.1.gbk
-https://s3.us-east-1.amazonaws.com/igv.org.genomes/hg19/hg19.json	 https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/json/hg19.json
+https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/ce11.json	 https://igv.org/genomes/json/ce11.json
+https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/danRer10.json	 https://igv.org/genomes/json/danRer10.json
+https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/danRer11.json	 https://igv.org/genomes/json/danRer11.json
+https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/dm3.json	 https://igv.org/genomes/json/dm3.json
+https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/dm6.json	 https://igv.org/genomes/json/dm6.json
+https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/hg18.json	 https://igv.org/genomes/json/hg18.json
+https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/hg19.json	 https://igv.org/genomes/json/hg19.json
+https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/hg38.json	 https://igv.org/genomes/json/hg38.json
+https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/hg38/hg38.json	 https://igv.org/genomes/json/hg38.json
+https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/hg38_1kg.json	 https://igv.org/genomes/json/hg38_1kg.json
+https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/hs1.json	 https://igv.org/genomes/json/hs1.json
+https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/mm10.json	 https://igv.org/genomes/json/mm10.json
+https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/mm9.json	 https://igv.org/genomes/json/mm9.json
+https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/mm39.json	 https://igv.org/genomes/json/mm39.json
+https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/sacCer3.json	 https://igv.org/genomes/json/sacCer3.json
+https://s3.us-east-1.amazonaws.com/igv.broadinstitute.org/genomes/NC_012920.1.gbk	https://igv.org/genomes/gbk/NC_012920.1.gbk
+https://s3.amazonaws.com/igv.broadinstitute.org/genomes/NC_012920.1.gbk	https://igv.org/genomes/gbk/NC_012920.1.gbk
+https://s3.us-east-1.amazonaws.com/igv.org.genomes/hg19/hg19.json	 https://igv.org/genomes/json/hg19.json
 
 #hg38
-https://raw.githubusercontent.com/igvteam/igv-genomes/refs/heads/main/json/hg38.json	https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/json/hg38.json
-https://s3.us-east-1.amazonaws.com/igv.broadinstitute.org/annotations/hg38/hg38_alias.tab	https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/data/hg38/hg38_alias.tab
+https://raw.githubusercontent.com/igvteam/igv-genomes/refs/heads/main/json/hg38.json	https://igv.org/genomes/json/hg38.json
+https://s3.us-east-1.amazonaws.com/igv.broadinstitute.org/annotations/hg38/hg38_alias.tab	https://igv.org/data/hg38/hg38_alias.tab
 https://s3.us-east-1.amazonaws.com/igv.broadinstitute.org/annotations/hg38/cytoBandIdeo.txt	https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/cytoBandIdeo.txt.gz
 https://s3.us-east-1.amazonaws.com/igv.broadinstitute.org/annotations/hg38/genes/refGene_hg38_collapsed.refgene.gz	https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/ncbiRefSeq.txt.gz
-https://s3.us-east-1.amazonaws.com/igv.org.genomes/hg38/hg38_1kg.json	 https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/json/hg38_1kg.json
-https://s3.us-east-1.amazonaws.com/igv.org.genomes/hg38/hg38.json	 https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/json/hg38.json
-https://s3.us-east-1.amazonaws.com/igv.org.genomes/hg38/hg38_alias.tab	https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/data/hg38/hg38_alias.tab
+https://s3.us-east-1.amazonaws.com/igv.org.genomes/hg38/hg38_1kg.json	 https://igv.org/genomes/json/hg38_1kg.json
+https://s3.us-east-1.amazonaws.com/igv.org.genomes/hg38/hg38.json	 https://igv.org/genomes/json/hg38.json
+https://s3.us-east-1.amazonaws.com/igv.org.genomes/hg38/hg38_alias.tab	https://igv.org/data/hg38/hg38_alias.tab
 https://s3.us-east-1.amazonaws.com/igv.org.genomes/hg38/clinvarMain.bb	https://hgdownload.soe.ucsc.edu/gbdb/hg38/bbi/clinvar/clinvarMain.bb
 https://s3.us-east-1.amazonaws.com/igv.org.genomes/hg38/mane.1.0.bb	https://ftp.ncbi.nlm.nih.gov/refseq/MANE/trackhub/data/release_1.0/MANE.GRCh38.v1.0.refseq.bb
 https://s3.us-east-1.amazonaws.com/igv.org.genomes/hg38/Homo_sapiens.GRCh38.94.chr.gff3.gz	https://ftp.ensembl.org/pub/release-94/gff3/homo_sapiens/Homo_sapiens.GRCh38.94.chr.gff3.gz
@@ -50,15 +50,15 @@ https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/hg38/gencode.v44.
 https://igv-genepattern-org.s3.us-east-1.amazonaws.com/genomes/hg38/ncbiRefSeq.txt.gz	https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/ncbiRefSeq.txt.gz
 
 #hg19
-https://s3.us-east-1.amazonaws.com/igv.broadinstitute.org/data/hg19/1kg/ALL.phase3_shapeit2_mvncall_integrated_v1b.20130502.genotypes.vcf.list	https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/data/hg19/ALL.phase3_shapeit2_mvncall_integrated_v1b.20130502.genotypes.vcf.list
-https://s3.us-east-1.amazonaws.com/igv.broadinstitute.org/data/hg19/1kg/integrated_call_samples_v3.20130502.ALL.panel	https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/data/hg19/integrated_call_samples_v3.20130502.ALL.panel
+https://s3.us-east-1.amazonaws.com/igv.broadinstitute.org/data/hg19/1kg/ALL.phase3_shapeit2_mvncall_integrated_v1b.20130502.genotypes.vcf.list	https://igv.org/data/hg19/ALL.phase3_shapeit2_mvncall_integrated_v1b.20130502.genotypes.vcf.list
+https://s3.us-east-1.amazonaws.com/igv.broadinstitute.org/data/hg19/1kg/integrated_call_samples_v3.20130502.ALL.panel	https://igv.org/data/hg19/integrated_call_samples_v3.20130502.ALL.panel
 https://s3.us-east-1.amazonaws.com/igv.broadinstitute.org/annotations/hg19/genes/refFlat.txt.gz	https://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/refFlat.txt.gz
 https://s3.us-east-1.amazonaws.com/igv.broadinstitute.org/annotations/hg19/genes/refGene_hg19.bed	https://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/refGene.txt.gz
 https://s3.us-east-1.amazonaws.com/igv.broadinstitute.org/annotations/hg19/genes/refGene.hg19.bed.gz	https://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/refGene.txt.gz
 https://s3.us-east-1.amazonaws.com/igv.broadinstitute.org/annotations/hg19/genes/ensGene.txt.gz	https://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/ensGene.txt.gz
 https://s3.us-east-1.amazonaws.com/igv.org.genomes/hg19/ensGene.txt.gz	https://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/ensGene.txt.gz
 https://s3.us-east-1.amazonaws.com/igv.org.genomes/hg19/ncbiRefSeq.sorted.txt.gz	https://igv.org/genomes/data/hg19/ncbiRefSeq.txt.gz
-https://s3.us-east-1.amazonaws.com/igv.org.genomes/hg19/hg19_alias.tab	https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/data/hg19/hg19_alias.tab
+https://s3.us-east-1.amazonaws.com/igv.org.genomes/hg19/hg19_alias.tab	https://igv.org/data/hg19/hg19_alias.tab
 https://s3.us-east-1.amazonaws.com/igv.org.genomes/hg19/refGene.sorted.txt.gz	https://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/refGene.txt.gz
 
 #mm10 -- gs bucket
@@ -104,16 +104,16 @@ https://s3.us-east-1.amazonaws.com/igv.org.genomes/ce11/refGene.sorted.txt.gz	ht
 https://s3.us-east-1.amazonaws.com/igv.org.genomes/bosTau8/refGene.sorted.txt.gz	https://hgdownload.soe.ucsc.edu/goldenPath/bosTau8/database/refGene.txt.gz
 
 #igv.js paper
-https://s3.amazonaws.com/igv.org.demo/gm12878_loops.bedpe	https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/data/demo/gm12878_loops.bedpe
+https://s3.amazonaws.com/igv.org.demo/gm12878_loops.bedpe	https://igv.org/data/demo/gm12878_loops.bedpe
 https://storage.googleapis.com/storage/v1/b/genomics-public-data/o/platinum-genomes%2Fbam%2FNA12878_S1.bam&alt=media	https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/data/NA12878/NIST_NA12878_HG001_HiSeq_300x/NHGRI_Illumina300X_novoalign_bams/HG001.hs37d5.300x.bam,
 https://storage.googleapis.com/storage/v1/b/genomics-public-data/o/platinum-genomes%2Fbam%2FNA12878_S1.bam.bai&alt=media	https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/data/NA12878/NIST_NA12878_HG001_HiSeq_300x/NHGRI_Illumina300X_novoalign_bams/HG001.hs37d5.300x.bam.bai
 gs://genomics-public-data/platinum-genomes/bam/NA12878_S1.bam	https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/data/NA12878/NIST_NA12878_HG001_HiSeq_300x/NHGRI_Illumina300X_novoalign_bams/HG001.hs37d5.300x.bam
 gs://genomics-public-data/platinum-genomes/bam/NA12878_S1.bam.bai	https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/data/NA12878/NIST_NA12878_HG001_HiSeq_300x/NHGRI_Illumina300X_novoalign_bams/HG001.hs37d5.300x.bam.bai
-https://s3.amazonaws.com/igv.org.demo/heart_slc25a3.bam	https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/data/tutorials/rna/heart_slc25a3.bam
-https://s3.amazonaws.com/igv.org.demo/heart_slc25a3.bam.bai	https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/data/tutorials/rna/heart_slc25a3.bam.bai
-https://s3.amazonaws.com/igv.org.demo/liver_slc25a3.bam	https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/data/tutorials/rna/liver_slc25a3.bam
-https://s3.amazonaws.com/igv.org.demo/liver_slc25a3.bam.bai	https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/data/tutorials/rna/liver_slc25a3.bam.bai
-https://s3.amazonaws.com/igv.org.demo/gwas_sample.tsv.gz	https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/data/demo/gwas_sample.tsv.gz
+https://s3.amazonaws.com/igv.org.demo/heart_slc25a3.bam	https://igv.org/data/tutorials/rna/heart_slc25a3.bam
+https://s3.amazonaws.com/igv.org.demo/heart_slc25a3.bam.bai	https://igv.org/data/tutorials/rna/heart_slc25a3.bam.bai
+https://s3.amazonaws.com/igv.org.demo/liver_slc25a3.bam	https://igv.org/data/tutorials/rna/liver_slc25a3.bam
+https://s3.amazonaws.com/igv.org.demo/liver_slc25a3.bam.bai	https://igv.org/data/tutorials/rna/liver_slc25a3.bam.bai
+https://s3.amazonaws.com/igv.org.demo/gwas_sample.tsv.gz	https://igv.org/data/demo/gwas_sample.tsv.gz
 
 #general
 https://s3.us-east-1.amazonaws.com/igv.org.app/desktop_google	https://igv.org/services/desktop_google
