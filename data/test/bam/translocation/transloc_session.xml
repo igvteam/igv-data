@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <Session genome="hg38" hasGeneTrack="false" hasSequenceTrack="true" nextAutoscaleGroup="3" path="/Users/jrobinso/Google Drive/Cancer Research Paper/Data for figures/E/transloc_session.xml" version="8">
     <Resources>
-        <Resource path="/Users/jrobinso/Google Drive/Cancer Research Paper/Data for figures/E/hg38.translocation.bam"/>
+        <Resource path="hg38.translocation.bam"/>
     </Resources>
     <Panel height="540" name="Panel1486774556623" width="1133">
         <Track altColor="0,0,178" autoScale="true" color="175,175,175" colorScale="ContinuousColorScale;0.0;60.0;255,255,255;175,175,175" displayMode="COLLAPSED" featureVisibilityWindow="-1" fontSize="10" id="/Users/jrobinso/Google Drive/Cancer Research Paper/Data for figures/E/hg38.translocation.bam_coverage" name="hg38.translocation.bam Coverage" showReference="false" snpThreshold="0.2" sortable="true" visible="true">
