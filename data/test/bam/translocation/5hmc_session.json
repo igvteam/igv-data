@@ -48,7 +48,7 @@
     }],
     "hubs": ["https://igv.org/genomes/hubs/hg38/hub.txt"],
     "maneTrixURL": "https://igv.org/genomes/data/hg38/mane.1.0.ix",
-    "aliasURL": "https://igv.org/genomes/data/hg38/hg38_alias.tab",
+    "aliasURL": "https://igv.org/data/hg38/hg38_alias.tab",
     "ucscID": "hg38",
     "name": "Human (hg38 1kg/GATK)",
     "cytobandURL": "https://igv.org/genomes/data/hg38/cytoBandIdeo.txt.gz",
