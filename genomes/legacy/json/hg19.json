@@ -4,7 +4,7 @@
   "fastaURL": "https://igv.org/genomes/data/hg19/hg19.fasta",
   "indexURL": "https://igv.org/genomes/data/hg19/hg19.fasta.fai",
   "cytobandURL": "https://igv.org/genomes/data/hg19/cytoBand.txt.gz",
-  "aliasURL": "https://igv.org/genomes/data/hg19/hg19_alias.tab",
+  "aliasURL": "https://igv.org/data/hg19/hg19_alias.tab",
   "twoBitURL": "https://igv.org/genomes/data/hg19/hg19.2bit",
   "chromSizesURL": "https://igv.org/genomes/data/hg19/hg19.chrom.sizes",
   "tracks": [

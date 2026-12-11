@@ -6,7 +6,7 @@
   "fastaURL": "https://1000genomes.s3.amazonaws.com/technical/reference/GRCh38_reference_genome/GRCh38_full_analysis_set_plus_decoy_hla.fa",
   "indexURL": "https://1000genomes.s3.amazonaws.com/technical/reference/GRCh38_reference_genome/GRCh38_full_analysis_set_plus_decoy_hla.fa.fai",
   "cytobandURL": "https://igv.org/genomes/data/hg38/cytoBandIdeo.txt.gz",
-  "aliasURL": "https://igv.org/genomes/data/hg38/hg38_alias.tab",
+  "aliasURL": "https://igv.org/data/hg38/hg38_alias.tab",
   "chromSizesURL": "https://igv.org/genomes/data/hg38/hg38.chrom.sizes",
   "maneBbURL": "https://igv.org/genomes/data/hg38/mane.1.0.bb",
   "maneTrixURL": "https://igv.org/genomes/data/hg38/mane.1.0.ix",

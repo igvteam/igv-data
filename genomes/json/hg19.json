@@ -5,7 +5,7 @@
   "indexURL": "https://igv.org/genomes/data/hg19/hg19.fasta.fai",
   "twoBitURL": "https://igv.org/genomes/data/hg19/hg19.2bit",
   "cytobandURL": "https://igv.org/genomes/data/hg19/cytoBand.txt.gz",
-  "aliasURL": "https://igv.org/genomes/data/hg19/hg19_alias.tab",
+  "aliasURL": "https://igv.org/data/hg19/hg19_alias.tab",
   "chromSizesURL": "https://hgdownload.soe.ucsc.edu/goldenPath/hg19/bigZips/hg19.chrom.sizes",
   "maneBbURL": "https://igv.org/genomes/data/hg19/ncbiRefSeqSelect.bb",
   "chromosomeOrder": [

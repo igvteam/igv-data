@@ -9,7 +9,7 @@
       "name": "Annotations",
       "type": "annotation",
       "format": "bigbed",
-      "url": "https://s3.amazonaws.com/igv.org.genomes/t2t-chm13-v1.1/CHM13.combined.v4.bb",
+      "url": "http://t2t.gi.ucsc.edu/chm13/hub/t2t-chm13-v1.0/CAT_V3/consensus_gene_set/CHM13.combined.v4.bb",
       "supportsWholeGenome": false,
       "height": 200,
       "displayMode": "EXPANDED",
