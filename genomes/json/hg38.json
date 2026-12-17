@@ -12,6 +12,7 @@
   "maneBbURL": "https://igv.org/genomes/data/hg38/mane.1.0.bb",
   "maneTrixURL": "https://igv.org/genomes/data/hg38/mane.1.0.ix",
   "rsdbURL": "https://igv.org/genomes/data/hg38/refSeqHistorical.bb",
+  "refseqDiffURL": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/ncbiRefSeq/ncbiRefSeqGenomicDiff.bb",
   "tracks": [
     {
       "id": "refseqAll",

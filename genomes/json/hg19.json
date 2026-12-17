@@ -8,6 +8,7 @@
   "aliasURL": "https://igv.org/data/hg19/hg19_alias.tab",
   "chromSizesURL": "https://hgdownload.soe.ucsc.edu/goldenPath/hg19/bigZips/hg19.chrom.sizes",
   "maneBbURL": "https://igv.org/genomes/data/hg19/ncbiRefSeqSelect.bb",
+  "refseqDiffURL": "https://hgdownload.soe.ucsc.edu/gbdb/hg19/ncbiRefSeq/ncbiRefSeqGenomicDiff.bb",
   "chromosomeOrder": [
     "chr1",
     "chr2",
