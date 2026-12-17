@@ -39,7 +39,6 @@
       "indexed": false,
       "format": "refgene",
       "visibilityWindow": -1,
-      "indexed": false,
       "order": 100000
     }
   ],
