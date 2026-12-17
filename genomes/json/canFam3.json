@@ -59,5 +59,8 @@
       "order": 100000
     }
   ],
-  "annotationHub": "https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/canFam3/hub.txt"
+  "annotationHubs": [
+    "https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/canFam3/hub.txt",
+    "https://hgdownload.gi.ucsc.edu/hubs/curated/canFam3/hub.txt"
+  ]
 }

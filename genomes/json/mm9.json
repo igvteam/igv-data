@@ -36,5 +36,8 @@
       "indexed": false,
       "order": 100000
     }
+  ],
+  "annotationHubs": [
+    "https://hgdownload.gi.ucsc.edu/hubs/curated/mm9/hub.txt"
   ]
 }

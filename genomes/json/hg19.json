@@ -46,5 +46,8 @@
       "order": 100000
     }
   ],
-  "annotationHub": "https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/hg19/hub.txt"
+  "annotationHubs": [
+    "https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/hg19/hub.txt",
+    "https://hgdownload.gi.ucsc.edu/hubs/curated/hg19/hub.txt"
+  ]
 }

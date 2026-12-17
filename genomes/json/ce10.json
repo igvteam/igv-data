@@ -16,5 +16,8 @@
       "order": 1000000,
       "searchable": true
     }
+  ],
+  "annotationHubs": [
+    "https://hgdownload.gi.ucsc.edu/hubs/curated/ce10/hub.txt"
   ]
 }

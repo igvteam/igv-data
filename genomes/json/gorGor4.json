@@ -42,5 +42,8 @@
       "indexed": false,
       "order": 100000
     }
+  ],
+  "annotationHubs": [
+    "https://hgdownload.gi.ucsc.edu/hubs/curated/gorGor4/hub.txt"
   ]
 }

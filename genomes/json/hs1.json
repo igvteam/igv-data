@@ -51,5 +51,8 @@
       "visibilityWindow": -1
     }
   ],
-  "annotationHub": "https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/hs1/hub.txt"
+  "annotationHubs": [
+    "https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/hs1/hub.txt",
+    "https://hgdownload.gi.ucsc.edu/hubs/curated/hs1/hub.txt"
+  ]
 }

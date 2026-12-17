@@ -42,5 +42,8 @@
       "visibilityWindow": -1,
       "order": 100000
     }
+  ],
+  "annotationHubs": [
+    "https://hgdownload.gi.ucsc.edu/hubs/curated/panTro4/hub.txt"
   ]
 }
