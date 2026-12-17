@@ -154,7 +154,7 @@ type bed 3
 longLabel Short Genetic Variants from dbSNP release 155
 subGroup1 view Views variants=Variants errs=Mapping_Errors
 visibility pack
-group var
+group varRep
 maxWindowCoverage 4000000
 compositeTrack on
 priority 0.8
