@@ -61,7 +61,7 @@ track dbSNP155Composite
 type bigBed
 shortLabel dbSNP 155
 longLabel dbSNP 155
-group var
+group varRep
 compositeTrack on
 bigDataUrl https://hgdownload.soe.ucsc.edu/gbdb/hg19/snp/dbSnp155.bb
 html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=hg19&g=dbSnp155Composite

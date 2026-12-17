@@ -43,11 +43,6 @@ label Comparative Genomics
 priority 6
 defaultIsClosed 1
 
-name var
-label Variation
-priority 7
-defaultIsClosed 1
-
 name rep
 label Repeats
 priority 7.2

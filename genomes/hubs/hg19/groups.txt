@@ -14,7 +14,7 @@ priority 3.4
 defaultIsClosed 1
 
 name varRep
-label Variation and Repeats
+label Variation
 priority 3.6
 defaultIsClosed 1
 
@@ -46,11 +46,6 @@ defaultIsClosed 1
 name compGeno
 label Comparative Genomics
 priority 6
-defaultIsClosed 1
-
-name var
-label Variation
-priority 7
 defaultIsClosed 1
 
 name rep
