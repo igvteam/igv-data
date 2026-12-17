@@ -5,3 +5,5 @@
 /data/hg19/bigGenePred.as
 /data/hg19/hg19.chrom.sizes
 /scratch/
+data/test/gbm/GBMCopyNumber.igv
+data/test/gbm/GBMCopyNumber.igv.tdf
