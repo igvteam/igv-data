@@ -28,8 +28,15 @@ hg18
     https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/hg18/gbm/hub.txt
 
 hg19
+    https://hgdownload.gi.ucsc.edu/hubs/curated/hg19/hubExt.txt
     https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/hg19/hub_1kg.txt
     https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/hg19/hub_tutorials.txt
+
+hg38
+    https://hgdownload.gi.ucsc.edu/hubs/curated/hg38/hubExt.txt
+
+hg38_1kg
+    https://hgdownload.gi.ucsc.edu/hubs/curated/hg38/hubExt.txt
 
 hs1
     https://hgdownload.soe.ucsc.edu/gbdb/hs1/hubs/public/hub.txt
@@ -38,6 +45,7 @@ macFas5
     https://hgdownload.soe.ucsc.edu/hubs/GCA/000/364/345/GCA_000364345.1/hub.txt
 
 mm10
+    https://hgdownload.gi.ucsc.edu/hubs/curated/mm10/hubExt.txt
     https://hgdownload.soe.ucsc.edu/hubs/GCF/000/001/635/GCF_000001635.26/hub.txt
 
 mm39

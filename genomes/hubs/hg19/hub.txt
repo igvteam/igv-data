@@ -1,6 +1,6 @@
 hub IGV
-shortLabel Default Annotations
-longLabel Default Annotations
+shortLabel UCSC Hosted Annotations
+longLabel UCSC Hosted Annotations
 useOneFile on
 
 genome hg19
