@@ -4,7 +4,7 @@
         <Resource path="../../bedpe/GSM1872886_GM12878_CTCF_PET.bedpe.txt"/>
     </Resources>
     <Panel height="624" name="DataPanel" width="1255">
-        <Track attributeKey="GSM1872886_GM12878_CTCF_PET.bedpe.txt" autoscale="true" clazz="org.broad.igv.bedpe.InteractionTrack" color="180,25,137" direction="UP" fontSize="10" graphType="NESTED_ARC" height="250" id="https://s3.amazonaws.com/igv.org.demo/GSM1872886_GM12878_CTCF_PET.bedpe.txt" name="GSM1872886_GM12878_CTCF_PET.bedpe.txt" showBlocks="false" thickness="1" visible="true"/>
+        <Track attributeKey="GSM1872886_GM12878_CTCF_PET.bedpe.txt" autoscale="true" clazz="org.broad.igv.bedpe.InteractionTrack" color="180,25,137" direction="UP" fontSize="10" graphType="NESTED_ARC" height="250" id="https://igv.org/data/test/bedpe/GSM1872886_GM12878_CTCF_PET.bedpe.txt" name="GSM1872886_GM12878_CTCF_PET.bedpe.txt" showBlocks="false" thickness="1" visible="true"/>
     </Panel>
     <Panel height="96" name="FeaturePanel" width="1255">
         <Track attributeKey="Reference sequence" clazz="org.broad.igv.track.SequenceTrack" fontSize="10" id="Reference sequence" name="Reference sequence" sequenceTranslationStrandValue="POSITIVE" shouldShowTranslation="false" visible="true"/>

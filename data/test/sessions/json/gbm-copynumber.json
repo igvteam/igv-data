@@ -3,12 +3,12 @@
   "locus": "chr7:52,338,217-57,756,711",
   "sampleinfo": [
     {
-      "url": "https://igv-genepattern-org.s3.amazonaws.com/demo/GBM-sampletable-samplemapping-colors.txt"
+      "url": "https://igv.org/data/test/gbm/GBM-sampletable-samplemapping-colors.txt"
     }
   ],
   "tracks": [
     {
-      "url": "https://igv-genepattern-org.s3.amazonaws.com/demo/GBMCopyNumber.seg.gz",
+      "url": "https://igv.org/data/test/gbm/GBMCopyNumber.seg.gz",
       "name": "GBM Copy Number",
       "order": 1,
       "format": "seg",

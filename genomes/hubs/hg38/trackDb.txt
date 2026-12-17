@@ -30,7 +30,7 @@ shortLabel MANE v1.0 - Refseq
 longLabel MANE v1.0 transcripts with RefSeq labels
 group genes
 bigDataUrl https://ftp.ncbi.nlm.nih.gov/refseq/MANE/trackhub/data/release_1.0/MANE.GRCh38.v1.0.refseq.bb
-labelFields nucAcc
+labelFields geneSymbol
 html https://www.ncbi.nlm.nih.gov/refseq/MANE/
 
 track maneRefseq
@@ -39,7 +39,7 @@ shortLabel MANE v1.0 - Ensembl
 longLabel MANE v1.0 transcripts with Ensembl labels
 group genes
 bigDataUrl https://ftp.ncbi.nlm.nih.gov/refseq/MANE/trackhub/data/release_1.0/MANE.GRCh38.v1.0.ensembl.bb
-labelFields nucAcc
+labelFields geneSymbol
 html https://www.ncbi.nlm.nih.gov/refseq/MANE/
 
 track gencode

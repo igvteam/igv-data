@@ -9,7 +9,7 @@
   ],
   "tracks": [
     {
-      "url": "https://s3.amazonaws.com/igv.org.demo/GSM3553630_HF-3177_chiapet.trans.chiasig.itx.ge2.bedpe.gz",
+      "url": "https://igv.org/data/test/bedpe/chiapet.trans.bedpe.gz",
       "name": "Trans Interactions",
       "format": "bedpe",
       "type": "interact",
@@ -25,7 +25,7 @@
       "max": 459
     },
     {
-      "url": "https://s3.amazonaws.com/igv.org.demo/GSM3553630_HF-3177_chiapet.cis.chiasig.sigf.itx.bedpe.gz",
+      "url": "https://igv.org/data/test/bedpe/chiapet.cis.bedpe.gz",
       "name": "Cis Interactions",
       "format": "bedpe",
       "type": "interact",
@@ -37,17 +37,6 @@
       "thickness": 1,
       "alpha": 0.02,
       "order": 6
-    },
-    {
-      "name": "Refseq Genes",
-      "format": "refgene",
-      "url": "https://igv.org/genomes/data/hg19/ncbiRefSeq.txt.gz",
-      "indexURL": "https://s3.amazonaws.com/igv.org.genomes/hg19/ncbiRefSeq.sorted.txt.gz.tbi",
-      "visibilityWindow": -1,
-      "removable": false,
-      "order": 1000000,
-      "infoURL": "https://www.ncbi.nlm.nih.gov/gene/?term=$$",
-      "type": "annotation"
     }
   ]
 }

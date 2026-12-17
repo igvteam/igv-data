@@ -1,30 +1,98 @@
 {
-	"version": "2.10.4",
-	"genome": "hg19",
-	"locus": "chr17:64,040,802-64,045,633",
-	"tracks": [
-		{
-			"id": "sniffles",
-			"url": "https://s3.amazonaws.com/igv.org.demo/SKBR3/reads_lr_skbr3.fa_ngmlr-0.2.3_mapped.bam.sniffles1kb_auto_l8_s5_noalt_filtered.tra.vcf",
-			"type": "variant",
-			"format": "vcf",
-			"name": "Translocations (Sniffles)",
-			"supportsWholeGenome": true,
-			"visibilityWindow": -1,
-			"showGenotypes": false,
-			"height": 40
-		},
-		{
-			"url": "https://s3.amazonaws.com/igv.org.demo/SKBR3/reads_lr_skbr3.fa_ngmlr-0.2.3_mapped.bam",
-			"indexURL": "https://s3.amazonaws.com/igv.org.demo/SKBR3/reads_lr_skbr3.fa_ngmlr-0.2.3_mapped.bam.bai",
-			"type": "alignment",
-			"format": "bam",
-			"name": "Alignments",
-			"height": 500,
-			"visibilityWindow": 10000,
-			"hideSmallIndels": true,
-			"indelSizeThreshold": 100,
-			"showSoftClips": true
-		}
-	]
+  "reference": {
+    "chromSizesURL": "https://hgdownload.soe.ucsc.edu/goldenPath/hg19/bigZips/hg19.chrom.sizes",
+    "maneBbURL": "https://igv.org/genomes/data/hg19/ncbiRefSeqSelect.bb",
+    "indexURL": "https://igv.org/genomes/data/hg19/hg19.fasta.fai",
+    "fastaURL": "https://igv.org/genomes/data/hg19/hg19.fasta",
+    "wholeGenomeView": true,
+    "chromosomeOrder": [
+      "chr1",
+      "chr2",
+      "chr3",
+      "chr4",
+      "chr5",
+      "chr6",
+      "chr7",
+      "chr8",
+      "chr9",
+      "chr10",
+      "chr11",
+      "chr12",
+      "chr13",
+      "chr14",
+      "chr15",
+      "chr16",
+      "chr17",
+      "chr18",
+      "chr19",
+      "chr20",
+      "chr21",
+      "chr22",
+      "chrX",
+      "chrY"
+    ],
+    "tracks": [{
+      "indexed": false,
+      "name": "Refseq All",
+      "format": "refgene",
+      "html": "https://www.ncbi.nlm.nih.gov/refseq/",
+      "id": "c6f2940c",
+      "type": "annotation",
+      "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/ncbiRefSeq.txt.gz",
+      "order": 2,
+      "rowHeight": 35
+    }],
+    "hubs": [
+      "https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/hg19/hub.txt",
+      "https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/hg19/hub_1kg.txt",
+      "https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/hg19/hub_tutorials.txt"
+    ],
+    "twoBitURL": "https://igv.org/genomes/data/hg19/hg19.2bit",
+    "aliasURL": "https://igv.org/genomes/data/hg19/hg19_alias.tab",
+    "name": "Human (GRCh37/hg19)",
+    "cytobandURL": "https://igv.org/genomes/data/hg19/cytoBand.txt.gz",
+    "id": "hg19"
+  },
+  "urlsRelativeToSession": true,
+  "locus": "chr17:64040802-64045633",
+  "tracks": [
+    {
+      "sequenceTranslationStrandValue": "+",
+      "name": "Reference sequence",
+      "shouldShowTranslation": false,
+      "id": "6ecac931",
+      "type": "sequence",
+      "order": -9007199254740991
+    },
+    {
+      "colorBy": "AF",
+      "format": "vcf",
+      "name": "Translocations (Sniffles)",
+      "id": "sniffles",
+      "type": "variant",
+      "url": "https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/data/test/vcf/reads_lr_skbr3.fa_ngmlr-0.2.3_mapped.bam.sniffles1kb_auto_l8_s5_noalt_filtered.tra.vcf",
+      "displayMode": "EXPANDED",
+      "order": 0,
+      "height": 40,
+      "rowHeight": 15
+    },
+    {
+      "visibilityWindow": 10000,
+      "color": "185,185,185",
+      "format": "bam",
+      "indexURL": "https://igv.org/data/test/bam/skbr3/reads_lr_skbr3.sampled.bam.bai",
+      "type": "alignment",
+      "url": "https://igv.org/data/test/bam/skbr3/reads_lr_skbr3.sampled.bam",
+      "displayMode": "EXPANDED",
+      "experimentType": "THIRD_GEN",
+      "duplicatesOption": "FILTER",
+      "hideSmallIndels": true,
+      "indexlSizeThreshold": 10,
+      "name": "Alignments",
+      "id": "926b127a",
+      "order": 1,
+      "height": 500,
+      "rowHeight": 14
+    }
+  ]
 }
