@@ -10,3 +10,6 @@ data/test/gbm/GBMCopyNumber.igv.tdf
 /data/hg38/refSeqHistorical.bb
 /data/hg38/uploadRefseq.sh
 /data/hg19/ncbiRefSeqSelect.bb
+/data/hg38/mane.1.0.bb
+/data/hg38/mane.1.0.ix
+/data/hg38/mane.1.0.ixx
