@@ -124,6 +124,7 @@ html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&g=rmsk
     longLabel RepeatMasker SINE repeats
     type bigBed 6 +
     spectrum on
+    maxWindowToDraw 10000000
     color 31,119,180
     parent repeatMasker
     visibility hide
@@ -136,6 +137,7 @@ html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&g=rmsk
     longLabel RepeatMasker LINE repeats
     type bigBed 6 +
     spectrum on
+    maxWindowToDraw 10000000
     color 255,127,14
     parent repeatMasker
     visibility hide
@@ -148,6 +150,7 @@ html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&g=rmsk
     longLabel RepeatMasker LTR repeats
     type bigBed 6 +
     spectrum on
+    maxWindowToDraw 10000000
     color 44,160,44
     parent repeatMasker
     visibility hide
@@ -160,6 +163,7 @@ html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&g=rmsk
     longLabel RepeatMasker DNA repeats
     type bigBed 6 +
     spectrum on
+    maxWindowToDraw 10000000
     color 214,39,40
     parent repeatMasker
     visibility hide
@@ -172,6 +176,7 @@ html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&g=rmsk
     longLabel RepeatMasker Simple repeat repeats
     type bigBed 6 +
     spectrum on
+    maxWindowToDraw 10000000
     color 148,103,189
     parent repeatMasker
     visibility hide
@@ -184,6 +189,7 @@ html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&g=rmsk
     longLabel RepeatMasker Low complexity repeats
     type bigBed 6 +
     spectrum on
+    maxWindowToDraw 10000000
     color 140,86,75
     parent repeatMasker
     visibility hide
@@ -196,6 +202,7 @@ html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&g=rmsk
     longLabel RepeatMasker Satellite repeats
     type bigBed 6 +
     spectrum on
+    maxWindowToDraw 10000000
     color 227,119,194
     parent repeatMasker
     visibility hide
@@ -208,6 +215,7 @@ html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&g=rmsk
     longLabel RepeatMasker rRNA repeats
     type bigBed 6 +
     spectrum on
+    maxWindowToDraw 10000000
     color 127,127,127
     parent repeatMasker
     visibility hide
@@ -220,6 +228,7 @@ html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&g=rmsk
     longLabel RepeatMasker scRNA repeats
     type bigBed 6 +
     spectrum on
+    maxWindowToDraw 10000000
     color 127,127,127
     parent repeatMasker
     visibility hide
@@ -232,6 +241,7 @@ html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&g=rmsk
     longLabel RepeatMasker snRNA repeats
     type bigBed 6 +
     spectrum on
+    maxWindowToDraw 10000000
     color 127,127,127
     parent repeatMasker
     visibility hide
@@ -244,6 +254,7 @@ html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&g=rmsk
     longLabel RepeatMasker srpRNA repeats
     type bigBed 6 +
     spectrum on
+    maxWindowToDraw 10000000
     color 127,127,127
     parent repeatMasker
     visibility hide
@@ -256,6 +267,7 @@ html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&g=rmsk
     longLabel RepeatMasker tRNA repeats
     type bigBed 6 +
     spectrum on
+    maxWindowToDraw 10000000
     color 127,127,127
     parent repeatMasker
     visibility hide
@@ -268,6 +280,7 @@ html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&g=rmsk
     longLabel RepeatMasker RC repeats
     type bigBed 6 +
     spectrum on
+    maxWindowToDraw 10000000
     color 188,189,34
     parent repeatMasker
     visibility hide
@@ -280,6 +293,7 @@ html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&g=rmsk
     longLabel RepeatMasker Retroposon repeats
     type bigBed 6 +
     spectrum on
+    maxWindowToDraw 10000000
     color 188,189,34
     parent repeatMasker
     visibility hide
@@ -292,6 +306,7 @@ html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&g=rmsk
     longLabel RepeatMasker Unspecified repeats
     type bigBed 6 +
     spectrum on
+    maxWindowToDraw 10000000
     color 188,189,34
     parent repeatMasker
     visibility hide
@@ -304,6 +319,7 @@ html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&g=rmsk
     longLabel RepeatMasker Unknown repeats
     type bigBed 6 +
     spectrum on
+    maxWindowToDraw 10000000
     color 23,190,207
     parent repeatMasker
     visibility hide

@@ -810,97 +810,97 @@
                       description="RepeatMasker SINE repeats"
                       hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=hg38&amp;g=rmsk"
                       color="31,119,180"
-                      trackLine="useScore=1"/>
+                      trackLine="visibilityWindow=10000000 useScore=1"/>
             <Resource name="LINE"
                       path="https://igv.org/genomes/data/hg38/repmask/LINE.bb"
                       description="RepeatMasker LINE repeats"
                       hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=hg38&amp;g=rmsk"
                       color="255,127,14"
-                      trackLine="useScore=1"/>
+                      trackLine="visibilityWindow=10000000 useScore=1"/>
             <Resource name="LTR"
                       path="https://igv.org/genomes/data/hg38/repmask/LTR.bb"
                       description="RepeatMasker LTR repeats"
                       hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=hg38&amp;g=rmsk"
                       color="44,160,44"
-                      trackLine="useScore=1"/>
+                      trackLine="visibilityWindow=10000000 useScore=1"/>
             <Resource name="DNA"
                       path="https://igv.org/genomes/data/hg38/repmask/DNA.bb"
                       description="RepeatMasker DNA repeats"
                       hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=hg38&amp;g=rmsk"
                       color="214,39,40"
-                      trackLine="useScore=1"/>
+                      trackLine="visibilityWindow=10000000 useScore=1"/>
             <Resource name="Simple_repeat"
                       path="https://igv.org/genomes/data/hg38/repmask/Simple_repeat.bb"
                       description="RepeatMasker Simple repeat repeats"
                       hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=hg38&amp;g=rmsk"
                       color="148,103,189"
-                      trackLine="useScore=1"/>
+                      trackLine="visibilityWindow=10000000 useScore=1"/>
             <Resource name="Low_complexity"
                       path="https://igv.org/genomes/data/hg38/repmask/Low_complexity.bb"
                       description="RepeatMasker Low complexity repeats"
                       hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=hg38&amp;g=rmsk"
                       color="140,86,75"
-                      trackLine="useScore=1"/>
+                      trackLine="visibilityWindow=10000000 useScore=1"/>
             <Resource name="Satellite"
                       path="https://igv.org/genomes/data/hg38/repmask/Satellite.bb"
                       description="RepeatMasker Satellite repeats"
                       hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=hg38&amp;g=rmsk"
                       color="227,119,194"
-                      trackLine="useScore=1"/>
+                      trackLine="visibilityWindow=10000000 useScore=1"/>
             <Resource name="RNA"
                       path="https://igv.org/genomes/data/hg38/repmask/RNA.bb"
                       description="RepeatMasker RNA repeats"
                       hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=hg38&amp;g=rmsk"
                       color="127,127,127"
-                      trackLine="useScore=1"/>
+                      trackLine="visibilityWindow=10000000 useScore=1"/>
             <Resource name="rRNA"
                       path="https://igv.org/genomes/data/hg38/repmask/rRNA.bb"
                       description="RepeatMasker rRNA repeats"
                       hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=hg38&amp;g=rmsk"
                       color="127,127,127"
-                      trackLine="useScore=1"/>
+                      trackLine="visibilityWindow=10000000 useScore=1"/>
             <Resource name="scRNA"
                       path="https://igv.org/genomes/data/hg38/repmask/scRNA.bb"
                       description="RepeatMasker scRNA repeats"
                       hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=hg38&amp;g=rmsk"
                       color="127,127,127"
-                      trackLine="useScore=1"/>
+                      trackLine="visibilityWindow=10000000 useScore=1"/>
             <Resource name="snRNA"
                       path="https://igv.org/genomes/data/hg38/repmask/snRNA.bb"
                       description="RepeatMasker snRNA repeats"
                       hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=hg38&amp;g=rmsk"
                       color="127,127,127"
-                      trackLine="useScore=1"/>
+                      trackLine="visibilityWindow=10000000 useScore=1"/>
             <Resource name="srpRNA"
                       path="https://igv.org/genomes/data/hg38/repmask/srpRNA.bb"
                       description="RepeatMasker srpRNA repeats"
                       hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=hg38&amp;g=rmsk"
                       color="127,127,127"
-                      trackLine="useScore=1"/>
+                      trackLine="visibilityWindow=10000000 useScore=1"/>
             <Resource name="tRNA"
                       path="https://igv.org/genomes/data/hg38/repmask/tRNA.bb"
                       description="RepeatMasker tRNA repeats"
                       hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=hg38&amp;g=rmsk"
                       color="127,127,127"
-                      trackLine="useScore=1"/>
+                      trackLine="visibilityWindow=10000000 useScore=1"/>
             <Resource name="RC"
                       path="https://igv.org/genomes/data/hg38/repmask/RC.bb"
                       description="RepeatMasker RC repeats"
                       hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=hg38&amp;g=rmsk"
                       color="188,189,34"
-                      trackLine="useScore=1"/>
+                      trackLine="visibilityWindow=10000000 useScore=1"/>
             <Resource name="Retroposon"
                       path="https://igv.org/genomes/data/hg38/repmask/Retroposon.bb"
                       description="RepeatMasker Retroposon repeats"
                       hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=hg38&amp;g=rmsk"
                       color="188,189,34"
-                      trackLine="useScore=1"/>
+                      trackLine="visibilityWindow=10000000 useScore=1"/>
             <Resource name="Unknown"
                       path="https://igv.org/genomes/data/hg38/repmask/Unknown.bb"
                       description="RepeatMasker Unknown repeats"
                       hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=hg38&amp;g=rmsk"
                       color="23,190,207"
-                      trackLine="useScore=1"/>
+                      trackLine="visibilityWindow=10000000 useScore=1"/>
         </Category>
         <Resource name="NuMTs Sequence"
                   path="https://hgdownload.soe.ucsc.edu/gbdb/hg38/bbi/nuMtSeq/nuMtSeq_hg38.bb"
