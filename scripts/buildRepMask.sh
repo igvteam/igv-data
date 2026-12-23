@@ -1,8 +1,8 @@
 #!/bin/bash
 #
-# Build the hg38 RepeatMasker tracks, one bigBed file per repeat class, from UCSC's rmsk table.  These are the
-# "Repeat Masker" tracks of the hg38 hub (genomes/hubs/hg38/trackDb.txt) and of the IGV 2.x "Load from Server"
-# menu (genomes/legacy/xml/hg38/hg38_annotations.xml).
+# Build the RepeatMasker tracks of a UCSC genome (hg38, hg19), one bigBed file per repeat class, from UCSC's rmsk
+# table.  These are the "Repeat Masker" tracks of the genome's hub (genomes/hubs/<genome>) and of the IGV 2.x
+# "Load from Server" menu (genomes/legacy/xml/<genome>/<genome>_annotations.xml).
 #
 # Each file is bed6+6:  chrom, start, end, repeat name, score, strand, then the class, family, Smith-Waterman
 # score and the mismatch, deletion and insertion rates of the table.
@@ -10,32 +10,40 @@
 #  - The score is 1000 less the mismatches, deletions and insertions per thousand bases, the value the UCSC
 #    browser shades the repeats of its RepeatMasker track by: the more a repeat has diverged the lighter it is.
 #    The Smith-Waterman score can not be the bed score, it runs far above the limit of 1000.
-#  - Classes RepeatMasker is unsure of ("DNA?", "LTR?", "RC?", "SINE?") are written to the file of the class.
-#    The class column keeps the question mark.
-#  - Only sequences of the hg38 reference IGV loads are kept.  The UCSC table also covers the fix and alt
-#    sequences of later patch releases.
+#  - Classes RepeatMasker is unsure of ("DNA?", "LTR?", ...) are written to the file of the class.  The class
+#    column keeps the question mark.
+#  - Only sequences of the genome's chrom.sizes file are kept, which are those of the reference IGV loads.  The
+#    UCSC table also covers the fix and alt sequences of later patch releases.
 #
 # Requires the UCSC tool bedToBigBed on the PATH (https://hgdownload.soe.ucsc.edu/admin/exe/).
 #
-# Usage: buildRepMaskHg38.sh [output directory] [rmsk.txt.gz]
+# Usage: buildRepMask.sh <genome> [output directory] [rmsk.txt.gz]
 #
+#   genome             UCSC name of the genome, hg38 or hg19
 #   output directory   default the current directory
 #   rmsk.txt.gz        a local copy of the UCSC table, downloaded if not given
 #
-# Writes <class>.bb for each class, to be uploaded to https://igv.org/genomes/data/hg38/repmask/.
+# Writes <class>.bb for each class, to be uploaded to https://igv.org/genomes/data/<genome>/repmask/.
 
 set -euo pipefail
 
-OUT=${1:-.}
-RMSK=${2:-}
+if [ $# -lt 1 ]; then
+    echo "Usage: $0 <genome> [output directory] [rmsk.txt.gz]" >&2
+    exit 1
+fi
+
+GENOME=$1
+OUT=${2:-.}
+RMSK=${3:-}
+UCSC=https://hgdownload.soe.ucsc.edu/goldenPath/$GENOME
 TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT
 
 if [ -z "$RMSK" ]; then
     RMSK="$TMP/rmsk.txt.gz"
-    curl -sf -o "$RMSK" https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/rmsk.txt.gz
+    curl -sf -o "$RMSK" "$UCSC/database/rmsk.txt.gz"
 fi
-curl -sf -o "$TMP/chrom.sizes" https://igv.org/genomes/data/hg38/hg38.chrom.sizes
+curl -sf -o "$TMP/chrom.sizes" "$UCSC/bigZips/$GENOME.chrom.sizes"
 
 mkdir -p "$OUT" "$TMP/bed"
 

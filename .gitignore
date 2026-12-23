@@ -13,4 +13,4 @@ data/test/gbm/GBMCopyNumber.igv.tdf
 /data/hg38/mane.1.0.bb
 /data/hg38/mane.1.0.ix
 /data/hg38/mane.1.0.ixx
-/data/hg38/repmask/
+/data/*/repmask/
