@@ -1,6 +1,6 @@
 #!/bin/bash
 #
-# Build the RepeatMasker tracks of a UCSC genome (hg38, hg19), one bigBed file per repeat class, from UCSC's rmsk
+# Build the RepeatMasker tracks of a UCSC genome (hg38, hg19, mm10, mm39), one bigBed file per repeat class, from UCSC's rmsk
 # table.  These are the "Repeat Masker" tracks of the genome's hub (genomes/hubs/<genome>) and of the IGV 2.x
 # "Load from Server" menu (genomes/legacy/xml/<genome>/<genome>_annotations.xml).
 #
@@ -19,7 +19,7 @@
 #
 # Usage: buildRepMask.sh <genome> [output directory] [rmsk.txt.gz]
 #
-#   genome             UCSC name of the genome, hg38 or hg19
+#   genome             UCSC name of the genome, hg38 for example
 #   output directory   default the current directory
 #   rmsk.txt.gz        a local copy of the UCSC table, downloaded if not given
 #

@@ -173,4 +173,90 @@
         </Category>
     </Category>
 
+    <Category name="Repeats">
+        <Category name="Repeat Masker"
+                  hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&amp;g=rmsk">
+            <Resource name="SINE"
+                      path="https://igv.org/genomes/data/mm39/repmask/SINE.bb"
+                      description="RepeatMasker SINE repeats"
+                      hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&amp;g=rmsk"
+                      trackLine="useScore=1"/>
+            <Resource name="LINE"
+                      path="https://igv.org/genomes/data/mm39/repmask/LINE.bb"
+                      description="RepeatMasker LINE repeats"
+                      hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&amp;g=rmsk"
+                      trackLine="useScore=1"/>
+            <Resource name="LTR"
+                      path="https://igv.org/genomes/data/mm39/repmask/LTR.bb"
+                      description="RepeatMasker LTR repeats"
+                      hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&amp;g=rmsk"
+                      trackLine="useScore=1"/>
+            <Resource name="DNA"
+                      path="https://igv.org/genomes/data/mm39/repmask/DNA.bb"
+                      description="RepeatMasker DNA repeats"
+                      hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&amp;g=rmsk"
+                      trackLine="useScore=1"/>
+            <Resource name="Simple_repeat"
+                      path="https://igv.org/genomes/data/mm39/repmask/Simple_repeat.bb"
+                      description="RepeatMasker Simple repeat repeats"
+                      hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&amp;g=rmsk"
+                      trackLine="useScore=1"/>
+            <Resource name="Low_complexity"
+                      path="https://igv.org/genomes/data/mm39/repmask/Low_complexity.bb"
+                      description="RepeatMasker Low complexity repeats"
+                      hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&amp;g=rmsk"
+                      trackLine="useScore=1"/>
+            <Resource name="Satellite"
+                      path="https://igv.org/genomes/data/mm39/repmask/Satellite.bb"
+                      description="RepeatMasker Satellite repeats"
+                      hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&amp;g=rmsk"
+                      trackLine="useScore=1"/>
+            <Resource name="rRNA"
+                      path="https://igv.org/genomes/data/mm39/repmask/rRNA.bb"
+                      description="RepeatMasker rRNA repeats"
+                      hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&amp;g=rmsk"
+                      trackLine="useScore=1"/>
+            <Resource name="scRNA"
+                      path="https://igv.org/genomes/data/mm39/repmask/scRNA.bb"
+                      description="RepeatMasker scRNA repeats"
+                      hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&amp;g=rmsk"
+                      trackLine="useScore=1"/>
+            <Resource name="snRNA"
+                      path="https://igv.org/genomes/data/mm39/repmask/snRNA.bb"
+                      description="RepeatMasker snRNA repeats"
+                      hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&amp;g=rmsk"
+                      trackLine="useScore=1"/>
+            <Resource name="srpRNA"
+                      path="https://igv.org/genomes/data/mm39/repmask/srpRNA.bb"
+                      description="RepeatMasker srpRNA repeats"
+                      hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&amp;g=rmsk"
+                      trackLine="useScore=1"/>
+            <Resource name="tRNA"
+                      path="https://igv.org/genomes/data/mm39/repmask/tRNA.bb"
+                      description="RepeatMasker tRNA repeats"
+                      hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&amp;g=rmsk"
+                      trackLine="useScore=1"/>
+            <Resource name="RC"
+                      path="https://igv.org/genomes/data/mm39/repmask/RC.bb"
+                      description="RepeatMasker RC repeats"
+                      hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&amp;g=rmsk"
+                      trackLine="useScore=1"/>
+            <Resource name="Retroposon"
+                      path="https://igv.org/genomes/data/mm39/repmask/Retroposon.bb"
+                      description="RepeatMasker Retroposon repeats"
+                      hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&amp;g=rmsk"
+                      trackLine="useScore=1"/>
+            <Resource name="Unspecified"
+                      path="https://igv.org/genomes/data/mm39/repmask/Unspecified.bb"
+                      description="RepeatMasker Unspecified repeats"
+                      hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&amp;g=rmsk"
+                      trackLine="useScore=1"/>
+            <Resource name="Unknown"
+                      path="https://igv.org/genomes/data/mm39/repmask/Unknown.bb"
+                      description="RepeatMasker Unknown repeats"
+                      hyperlink="https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm39&amp;g=rmsk"
+                      trackLine="useScore=1"/>
+        </Category>
+    </Category>
+
 </Global>

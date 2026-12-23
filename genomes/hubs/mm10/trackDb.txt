@@ -115,3 +115,188 @@ url https://jaspar.genereg.net/search?q=$$&collection=all&tax_group=all&tax_id=a
     priority 1
     bigDataUrl https://hgdownload.soe.ucsc.edu/gbdb/mm10/jaspar/JASPAR2024.bb
     filter.score 400
+
+##### Repeats
+
+track repeatMasker
+superTrack on
+shortLabel Repeat Masker
+longLabel Repeat Masker
+group rep
+html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm10&g=rmsk
+
+    track rmskSINE
+    shortLabel SINE
+    longLabel RepeatMasker SINE repeats
+    type bigBed 6 +
+    spectrum on
+    parent repeatMasker
+    visibility hide
+    priority 1
+    bigDataUrl https://igv.org/genomes/data/mm10/repmask/SINE.bb
+    html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm10&g=rmsk
+
+    track rmskLINE
+    shortLabel LINE
+    longLabel RepeatMasker LINE repeats
+    type bigBed 6 +
+    spectrum on
+    parent repeatMasker
+    visibility hide
+    priority 2
+    bigDataUrl https://igv.org/genomes/data/mm10/repmask/LINE.bb
+    html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm10&g=rmsk
+
+    track rmskLTR
+    shortLabel LTR
+    longLabel RepeatMasker LTR repeats
+    type bigBed 6 +
+    spectrum on
+    parent repeatMasker
+    visibility hide
+    priority 3
+    bigDataUrl https://igv.org/genomes/data/mm10/repmask/LTR.bb
+    html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm10&g=rmsk
+
+    track rmskDNA
+    shortLabel DNA
+    longLabel RepeatMasker DNA repeats
+    type bigBed 6 +
+    spectrum on
+    parent repeatMasker
+    visibility hide
+    priority 4
+    bigDataUrl https://igv.org/genomes/data/mm10/repmask/DNA.bb
+    html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm10&g=rmsk
+
+    track rmskSimplerepeat
+    shortLabel Simple_repeat
+    longLabel RepeatMasker Simple repeat repeats
+    type bigBed 6 +
+    spectrum on
+    parent repeatMasker
+    visibility hide
+    priority 5
+    bigDataUrl https://igv.org/genomes/data/mm10/repmask/Simple_repeat.bb
+    html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm10&g=rmsk
+
+    track rmskLowcomplexity
+    shortLabel Low_complexity
+    longLabel RepeatMasker Low complexity repeats
+    type bigBed 6 +
+    spectrum on
+    parent repeatMasker
+    visibility hide
+    priority 6
+    bigDataUrl https://igv.org/genomes/data/mm10/repmask/Low_complexity.bb
+    html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm10&g=rmsk
+
+    track rmskSatellite
+    shortLabel Satellite
+    longLabel RepeatMasker Satellite repeats
+    type bigBed 6 +
+    spectrum on
+    parent repeatMasker
+    visibility hide
+    priority 7
+    bigDataUrl https://igv.org/genomes/data/mm10/repmask/Satellite.bb
+    html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm10&g=rmsk
+
+    track rmskRNA
+    shortLabel RNA
+    longLabel RepeatMasker RNA repeats
+    type bigBed 6 +
+    spectrum on
+    parent repeatMasker
+    visibility hide
+    priority 8
+    bigDataUrl https://igv.org/genomes/data/mm10/repmask/RNA.bb
+    html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm10&g=rmsk
+
+    track rmskrRNA
+    shortLabel rRNA
+    longLabel RepeatMasker rRNA repeats
+    type bigBed 6 +
+    spectrum on
+    parent repeatMasker
+    visibility hide
+    priority 9
+    bigDataUrl https://igv.org/genomes/data/mm10/repmask/rRNA.bb
+    html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm10&g=rmsk
+
+    track rmskscRNA
+    shortLabel scRNA
+    longLabel RepeatMasker scRNA repeats
+    type bigBed 6 +
+    spectrum on
+    parent repeatMasker
+    visibility hide
+    priority 10
+    bigDataUrl https://igv.org/genomes/data/mm10/repmask/scRNA.bb
+    html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm10&g=rmsk
+
+    track rmsksnRNA
+    shortLabel snRNA
+    longLabel RepeatMasker snRNA repeats
+    type bigBed 6 +
+    spectrum on
+    parent repeatMasker
+    visibility hide
+    priority 11
+    bigDataUrl https://igv.org/genomes/data/mm10/repmask/snRNA.bb
+    html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm10&g=rmsk
+
+    track rmsksrpRNA
+    shortLabel srpRNA
+    longLabel RepeatMasker srpRNA repeats
+    type bigBed 6 +
+    spectrum on
+    parent repeatMasker
+    visibility hide
+    priority 12
+    bigDataUrl https://igv.org/genomes/data/mm10/repmask/srpRNA.bb
+    html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm10&g=rmsk
+
+    track rmsktRNA
+    shortLabel tRNA
+    longLabel RepeatMasker tRNA repeats
+    type bigBed 6 +
+    spectrum on
+    parent repeatMasker
+    visibility hide
+    priority 13
+    bigDataUrl https://igv.org/genomes/data/mm10/repmask/tRNA.bb
+    html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm10&g=rmsk
+
+    track rmskRC
+    shortLabel RC
+    longLabel RepeatMasker RC repeats
+    type bigBed 6 +
+    spectrum on
+    parent repeatMasker
+    visibility hide
+    priority 14
+    bigDataUrl https://igv.org/genomes/data/mm10/repmask/RC.bb
+    html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm10&g=rmsk
+
+    track rmskOther
+    shortLabel Other
+    longLabel RepeatMasker Other repeats
+    type bigBed 6 +
+    spectrum on
+    parent repeatMasker
+    visibility hide
+    priority 15
+    bigDataUrl https://igv.org/genomes/data/mm10/repmask/Other.bb
+    html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm10&g=rmsk
+
+    track rmskUnknown
+    shortLabel Unknown
+    longLabel RepeatMasker Unknown repeats
+    type bigBed 6 +
+    spectrum on
+    parent repeatMasker
+    visibility hide
+    priority 16
+    bigDataUrl https://igv.org/genomes/data/mm10/repmask/Unknown.bb
+    html https://genome.ucsc.edu/cgi-bin/hgTrackUi?db=mm10&g=rmsk
