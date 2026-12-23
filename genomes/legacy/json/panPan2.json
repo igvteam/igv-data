@@ -22,5 +22,14 @@
       "hidden": true,
       "searchable": true
     }
-  ]
+  ],
+  "annotationHubs": [
+    "https://hgdownload.soe.ucsc.edu/hubs/GCF/000/258/655/GCF_000258655.2/hub.txt",
+    "https://hgdownload.gi.ucsc.edu/hubs/curated/panPan2/hub.txt"
+  ],
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/goldenPath/panPan2/bigZips/panPan2.2bit",
+  "wholeGenomeView": true,
+  "description": "pygmy chimpanzee (Ulindi refseq 2015)\nPan paniscus/GCF_000258655.2_panpan1.1 genome assembly",
+  "aliasURL": "https://hgdownload.soe.ucsc.edu/goldenPath/panPan2/bigZips/panPan2.chromAlias.txt",
+  "chromSizesURL": "https://hgdownload.soe.ucsc.edu/goldenPath/panPan2/bigZips/panPan2.chrom.sizes"
 }

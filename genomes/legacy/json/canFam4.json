@@ -17,5 +17,10 @@
       "indexed": false,
       "order": 1000000
     }
-  ]
+  ],
+  "annotationHubs": [
+    "https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/canFam4/hub.txt",
+    "https://hgdownload.gi.ucsc.edu/hubs/curated/canFam4/hub.txt"
+  ],
+  "wholeGenomeView": true
 }

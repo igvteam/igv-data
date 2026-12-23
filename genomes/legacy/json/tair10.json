@@ -17,5 +17,9 @@
       "order": 1000000,
       "searchable": true
     }
-  ]
+  ],
+  "annotationHubs": [
+    "https://hgdownload.soe.ucsc.edu/hubs/GCF/000/001/735/GCF_000001735.3/hub.txt"
+  ],
+  "wholeGenomeView": true
 }

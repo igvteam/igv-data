@@ -16,5 +16,9 @@
       "url": "https://hgdownload.soe.ucsc.edu/goldenPath/panTro6/database/ncbiRefSeqCurated.txt.gz",
       "order": 1000000
     }
+  ],
+  "annotationHubs": [
+    "https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/panTro6/hub.txt",
+    "https://hgdownload.gi.ucsc.edu/hubs/curated/panTro6/hub.txt"
   ]
 }

@@ -13,5 +13,16 @@
       "indexed": false,
       "order": 1000000
     }
-  ]
+  ],
+  "annotationHubs": [
+    "https://hgdownload.soe.ucsc.edu/hubs/GCF/000/001/895/GCF_000001895.5/hub.txt",
+    "https://hgdownload.gi.ucsc.edu/hubs/curated/rn6/hub.txt"
+  ],
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/000/001/895/GCF_000001895.5/GCF_000001895.5.2bit",
+  "twoBitBptURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/000/001/895/GCF_000001895.5/GCF_000001895.5.2bit.bpt",
+  "nameSet": "ucsc",
+  "wholeGenomeView": true,
+  "description": "Norway rat Rnor6.0\nRattus norvegicus/GCF_000001895.5_Rnor_6.0 genome assembly",
+  "chromAliasBbURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/000/001/895/GCF_000001895.5/GCF_000001895.5.chromAlias.bb",
+  "chromSizesURL": "https://hgdownload.soe.ucsc.edu/hubs/GCF/000/001/895/GCF_000001895.5/GCF_000001895.5.chrom.sizes.txt"
 }

@@ -16,5 +16,11 @@
       "searchable": true,
       "order": 1000000
     }
-  ]
+  ],
+  "annotationHubs": [
+    "https://hgdownload.gi.ucsc.edu/hubs/curated/strPur2/hub.txt"
+  ],
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/goldenPath/strPur2/bigZips/strPur2.2bit",
+  "wholeGenomeView": true,
+  "chromSizesURL": "https://hgdownload.soe.ucsc.edu/goldenPath/strPur2/bigZips/strPur2.chrom.sizes"
 }

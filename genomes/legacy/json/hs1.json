@@ -52,5 +52,10 @@
       "hidden": true,
       "searchable": true
     }
-  ]
+  ],
+  "annotationHubs": [
+    "https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/hs1/hub.txt",
+    "https://hgdownload.gi.ucsc.edu/hubs/curated/hs1/hub.txt"
+  ],
+  "wholeGenomeView": true
 }

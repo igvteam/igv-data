@@ -15,5 +15,10 @@
       "url": "https://hgdownload.soe.ucsc.edu/goldenPath/danRer11/database/ncbiRefSeqCurated.txt.gz",
       "order": 1000000
     }
-  ]
+  ],
+  "annotationHubs": [
+    "https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/danRer11/hub.txt",
+    "https://hgdownload.gi.ucsc.edu/hubs/curated/danRer11/hub.txt"
+  ],
+  "wholeGenomeView": true
 }

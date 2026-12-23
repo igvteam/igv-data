@@ -16,5 +16,10 @@
       "url": "https://hgdownload.soe.ucsc.edu/goldenPath/canFam5/database/refGene.txt.gz",
       "order": 1000000
     }
-  ]
+  ],
+  "annotationHubs": [
+    "https://raw.githubusercontent.com/igvteam/igv-data/refs/heads/main/genomes/hubs/canFam5/hub.txt",
+    "https://hgdownload.gi.ucsc.edu/hubs/curated/canFam5/hub.txt"
+  ],
+  "wholeGenomeView": true
 }

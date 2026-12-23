@@ -22,5 +22,12 @@
       "hidden": true,
       "searchable": true
     }
-  ]
+  ],
+  "annotationHubs": [
+    "https://hgdownload.gi.ucsc.edu/hubs/curated/panTro4/hub.txt"
+  ],
+  "twoBitURL": "https://hgdownload.soe.ucsc.edu/goldenPath/panTro4/bigZips/panTro4.2bit",
+  "wholeGenomeView": true,
+  "aliasURL": "https://hgdownload.soe.ucsc.edu/goldenPath/panTro4/bigZips/panTro4.chromAlias.txt",
+  "chromSizesURL": "https://hgdownload.soe.ucsc.edu/goldenPath/panTro4/bigZips/panTro4.chrom.sizes"
 }
